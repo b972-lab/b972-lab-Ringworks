@@ -1,0 +1,2 @@
+93c0babf09644b33e780fc3a39b507931e64df1a604ade07bca9eeedaf7d0cad  ringworks-1.0.5.jar
+b741647f5da57cd77a51556e1d1b5cf2ede8af964745273c33d5191214fbe055  ringworks-1.0.5-source.zip
