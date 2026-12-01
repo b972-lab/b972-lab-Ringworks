@@ -1,0 +1,4 @@
+ca0cbbb2608ec4d552e9034788921801f72dbde0afce846e50f84f0460eeed8f  ringworks-1.0.1.jar
+a5e2d52f82c0c769b2f314041d573f3462e206cc1bdb2115536d8c4cf1b67292  ringworks-1.0.1-source.zip
+3a51b58a6e116b829525f8f14d25f52ee3053159bfca5e17d12571d4bb24b0ff  ringworks-1.0.1-gameplay.zip
+f08f6c1f754308fbf00db5e25fa93b33e0e5b55b14db19084b3fd3e6f65b6252  ringworks-1.0.1-test-report.md
